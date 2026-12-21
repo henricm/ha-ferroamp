@@ -1,4 +1,4 @@
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg?style=for-the-badge)](https://github.com/hacs/integration)
+[![Open in the Home Assistant Marketplace](https://img.shields.io/badge/Marketplace-Default-orange.svg?style=for-the-badge)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=henricm&repository=ha-ferroamp&category=integration)
 [![Join the chat at https://gitter.im/ha-ferroamp/community](https://img.shields.io/gitter/room/henricm/ha-ferroamp?style=for-the-badge)](https://gitter.im/ha-ferroamp/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 # Home assistant sensors for Ferroamp EnergyHub
@@ -16,13 +16,10 @@ Ferroamp MQTT support sends updates to these topics:
 
 ## Installation
 
-### Install using HACS (recommended)
-The repository is compatible with HACS (Home Assistant Community Store).
+### Install from the Marketplace (recommended)
+On Home Assistant 2026.11 or newer, open the built-in [Marketplace](https://www.home-assistant.io/integrations/marketplace/), search for `Ferroamp Sensors` and install it. The Marketplace keeps track of updates, so you can easily upgrade this component to the latest version. The badge at the top of this page opens it directly.
 
-Install HACS and search for `Ferroamp Sensors` and install it directly from HACS. HACS will keep track of updates and you can easily upgrade this component to the latest version.
-
-* https://hacs.xyz/docs/installation/manual
-   * https://hacs.xyz/docs/basic/getting_started
+Older Home Assistant versions can still install it with [HACS](https://hacs.xyz/) the same way.
 
 ### Git installation
 
