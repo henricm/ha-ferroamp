@@ -3,7 +3,7 @@ from unittest import mock
 from homeassistant import data_entry_flow
 from homeassistant.data_entry_flow import FlowResultType
 import pytest
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.ferroamp import CONF_NAME, CONF_PREFIX, config_flow
 from custom_components.ferroamp.const import CONF_INTERVAL

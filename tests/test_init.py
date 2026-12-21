@@ -4,10 +4,7 @@ import uuid
 from homeassistant.const import CONF_NAME, CONF_PREFIX
 from homeassistant.helpers import device_registry
 import pytest
-from pytest_homeassistant_custom_component.common import (
-    MockConfigEntry,
-    async_fire_mqtt_message,
-)
+from pytest_homeassistant.common import MockConfigEntry, async_fire_mqtt_message
 
 from custom_components.ferroamp import ATTR_POWER, ATTR_TARGET, async_setup
 from custom_components.ferroamp.const import (
