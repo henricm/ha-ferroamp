@@ -1,4 +1,5 @@
 # From our manifest.json for our custom component
 janus==2.1.1
 # Strictly for tests
-pytest-homeassistant-custom-component==0.13.348
+pytest-cov==7.1.0
+pytest-homeassistant[bluetooth]==2026.12.3

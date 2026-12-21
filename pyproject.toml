@@ -1,6 +1,6 @@
 [project]
 name = "ha-ferroamp"
-requires-python = ">=3.14, <4.0"
+requires-python = ">=3.14.2, <4.0"
 
 [tool.coverage.run]
 source = ["custom_components"]
@@ -32,7 +32,8 @@ extend-exclude = '''
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 norecursedirs = [".git"]
-addopts = ["--strict-markers", "--cov=custom_components"]
+addopts = ["--strict-markers", "--cov=custom_components", "-p", "no:respx"]
+pythonpath = ["."]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
 

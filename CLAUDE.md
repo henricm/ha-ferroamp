@@ -73,6 +73,6 @@ The project uses commitlint with conventional commits format. Commits must follo
 
 ## Testing
 
-Tests use `pytest-homeassistant-custom-component` which provides Home Assistant test fixtures. The `conftest.py` enables custom integration loading and mocks persistent notifications.
+Tests use `pytest-homeassistant` (published by Home Assistant core) which provides Home Assistant test fixtures; import helpers from `pytest_homeassistant.common`. Its version matches the Home Assistant release it pins, so upgrade both together. The `[bluetooth]` extra is required even though this integration doesn't use Bluetooth: an autouse fixture patches `habluetooth`, which is otherwise installed unpinned at an incompatible version. Custom integrations load by default; `conftest.py` only mocks persistent notifications.
 
-Required Python version: 3.14+
+Required Python version: 3.14.2+
