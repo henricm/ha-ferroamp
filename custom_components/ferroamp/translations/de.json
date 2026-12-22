@@ -1,0 +1,32 @@
+{
+  "config": {
+    "error": {
+      "name": "Der angegebene Name ist ungültig",
+      "prefix": "Das angegebene Präfix ist ungültig."
+    },
+    "step": {
+      "user": {
+        "data": {
+          "name": "Name des EnergyHub",
+          "prefix": "Präfix"
+        },
+        "title": "MQTT-Präfix und Name",
+        "description": "Gib das Präfix für EnergyHub ExtApi und einen Namen für den EnergyHub ein"
+      }
+    }
+  },
+  "options": {
+    "error": {
+      "interval": "Das Intervall muss eine positive ganze Zahl sein"
+    },
+    "step": {
+      "init": {
+        "title": "Ferroamp-Optionen",
+        "data": {
+          "interval": "Aktualisierungsintervall in Sekunden (Standardwert bei leerem Feld 30)"
+        }
+      }
+    }
+  },
+  "services": {}
+}
