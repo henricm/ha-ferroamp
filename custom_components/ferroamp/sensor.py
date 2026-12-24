@@ -1591,7 +1591,14 @@ class FerroampSensor(SensorEntity, RestoreEntity):
         **kwargs: Any,
     ) -> None:
         """Initialize the sensor."""
-        self._attr_name = name
+        # The English name is the source of both the translation key and the entity
+        # id, so entity ids don't depend on the configured language.
+        base_name, _, phase = name.rpartition(" ")
+        if phase in ("L1", "L2", "L3"):
+            self._attr_translation_key = slugify(f"{base_name} phase")
+            self._attr_translation_placeholders = {"phase": phase}
+        else:
+            self._attr_translation_key = slugify(name)
         self._attr_has_entity_name = True
         self._attr_unit_of_measurement = unit
         self._attr_native_unit_of_measurement = unit

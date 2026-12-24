@@ -78,6 +78,19 @@ async def test_flow_user_creates_config_entry(hass, mqtt_mock):
     await hass.async_block_till_done(wait_background_tasks=True)
 
 
+async def test_flow_user_aborts_when_already_configured(hass, mqtt_mock):
+    """Test the same EnergyHub name can't be configured twice."""
+    MockConfigEntry(domain=config_flow.DOMAIN, unique_id="ferroamp").add_to_hass(hass)
+    _result = await hass.config_entries.flow.async_init(
+        config_flow.DOMAIN, context={"source": "user"}
+    )
+    result = await hass.config_entries.flow.async_configure(
+        _result["flow_id"], user_input={}
+    )
+    assert result["type"] == FlowResultType.ABORT
+    assert result["reason"] == "already_configured"
+
+
 async def test_options_flow(hass, mqtt_mock):
     """Test config flow options."""
     config_entry = MockConfigEntry(
