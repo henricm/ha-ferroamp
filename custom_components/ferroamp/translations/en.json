@@ -13,12 +13,12 @@
         "title": "MQTT prefix and name",
         "description": "Enter the prefix for EnergyHub ExtApi and a name for the EnergyHub"
       }
+    },
+    "abort": {
+      "already_configured": "An EnergyHub with this name is already configured"
     }
   },
   "options": {
-    "error": {
-      "interval": "Interval must be a positive integer"
-    },
     "step": {
       "init": {
         "title": "Ferroamp options",
@@ -28,7 +28,275 @@
       }
     }
   },
-  "services":  {
-
+  "entity": {
+    "sensor": {
+      "adaptive_current_equalization": {
+        "name": "Adaptive Current Equalization"
+      },
+      "adaptive_current_equalization_phase": {
+        "name": "Adaptive Current Equalization {phase}"
+      },
+      "apparent_power": {
+        "name": "Apparent power"
+      },
+      "available_active_current_for_load_balancing": {
+        "name": "Available Active Current For Load Balancing"
+      },
+      "available_rms_current_for_load_balancing": {
+        "name": "Available RMS Current For Load Balancing"
+      },
+      "available_three_phase_active_current_for_load_balancing": {
+        "name": "Available Three Phase Active Current For Load Balancing"
+      },
+      "battery_current": {
+        "name": "Battery Current"
+      },
+      "battery_energy_consumed": {
+        "name": "Battery Energy Consumed"
+      },
+      "battery_energy_produced": {
+        "name": "Battery Energy Produced"
+      },
+      "battery_power": {
+        "name": "Battery Power"
+      },
+      "battery_voltage": {
+        "name": "Battery Voltage"
+      },
+      "consumption_power": {
+        "name": "Consumption Power"
+      },
+      "consumption_power_phase": {
+        "name": "Consumption Power {phase}"
+      },
+      "consumption_power_reactive": {
+        "name": "Consumption Power Reactive"
+      },
+      "consumption_power_reactive_phase": {
+        "name": "Consumption Power Reactive {phase}"
+      },
+      "control_status": {
+        "name": "Control Status"
+      },
+      "dc_link_voltage": {
+        "name": "DC Link Voltage"
+      },
+      "estimated_grid_frequency": {
+        "name": "Estimated Grid Frequency"
+      },
+      "extapi_version": {
+        "name": "Extapi Version"
+      },
+      "external_active_current": {
+        "name": "External Active Current"
+      },
+      "external_active_current_phase": {
+        "name": "External Active Current {phase}"
+      },
+      "external_energy_consumed": {
+        "name": "External Energy Consumed"
+      },
+      "external_energy_consumed_phase": {
+        "name": "External Energy Consumed {phase}"
+      },
+      "external_energy_produced": {
+        "name": "External Energy Produced"
+      },
+      "external_energy_produced_phase": {
+        "name": "External Energy Produced {phase}"
+      },
+      "external_voltage": {
+        "name": "External Voltage"
+      },
+      "external_voltage_phase": {
+        "name": "External Voltage {phase}"
+      },
+      "fault_state": {
+        "name": "Fault State"
+      },
+      "faultcode": {
+        "name": "Faultcode"
+      },
+      "grid_current": {
+        "name": "Grid Current"
+      },
+      "grid_current_phase": {
+        "name": "Grid Current {phase}"
+      },
+      "grid_power": {
+        "name": "Grid Power"
+      },
+      "grid_power_phase": {
+        "name": "Grid Power {phase}"
+      },
+      "grid_power_reactive": {
+        "name": "Grid Power Reactive"
+      },
+      "grid_power_reactive_phase": {
+        "name": "Grid Power Reactive {phase}"
+      },
+      "grid_reactive_current": {
+        "name": "Grid Reactive Current"
+      },
+      "grid_reactive_current_phase": {
+        "name": "Grid Reactive Current {phase}"
+      },
+      "inverter_energy_consumed": {
+        "name": "Inverter Energy Consumed"
+      },
+      "inverter_energy_consumed_phase": {
+        "name": "Inverter Energy Consumed {phase}"
+      },
+      "inverter_energy_produced": {
+        "name": "Inverter Energy Produced"
+      },
+      "inverter_energy_produced_phase": {
+        "name": "Inverter Energy Produced {phase}"
+      },
+      "inverter_power_active": {
+        "name": "Inverter Power, Active"
+      },
+      "inverter_power_active_phase": {
+        "name": "Inverter Power, Active {phase}"
+      },
+      "inverter_power_reactive": {
+        "name": "Inverter Power, Reactive"
+      },
+      "inverter_power_reactive_phase": {
+        "name": "Inverter Power, Reactive {phase}"
+      },
+      "inverter_reactive_current": {
+        "name": "Inverter Reactive Current"
+      },
+      "inverter_reactive_current_phase": {
+        "name": "Inverter Reactive Current {phase}"
+      },
+      "inverter_rms_current": {
+        "name": "Inverter RMS Current"
+      },
+      "inverter_rms_current_phase": {
+        "name": "Inverter RMS Current {phase}"
+      },
+      "load_energy_consumed": {
+        "name": "Load Energy Consumed"
+      },
+      "load_energy_consumed_phase": {
+        "name": "Load Energy Consumed {phase}"
+      },
+      "load_energy_produced": {
+        "name": "Load Energy Produced"
+      },
+      "load_energy_produced_phase": {
+        "name": "Load Energy Produced {phase}"
+      },
+      "pcb_temperature": {
+        "name": "PCB Temperature"
+      },
+      "pv_string_current": {
+        "name": "PV String Current"
+      },
+      "pv_string_power": {
+        "name": "PV String Power"
+      },
+      "pv_string_voltage": {
+        "name": "PV String Voltage"
+      },
+      "rated_capacity": {
+        "name": "Rated Capacity"
+      },
+      "rated_power": {
+        "name": "Rated Power"
+      },
+      "relay_status": {
+        "name": "Relay Status"
+      },
+      "solar_power": {
+        "name": "Solar Power"
+      },
+      "state_of_charge": {
+        "name": "State of Charge"
+      },
+      "state_of_health": {
+        "name": "State of Health"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "system_state": {
+        "name": "System State"
+      },
+      "system_state_of_charge": {
+        "name": "System State of Charge"
+      },
+      "system_state_of_health": {
+        "name": "System State of Health"
+      },
+      "total_energy": {
+        "name": "Total Energy"
+      },
+      "total_energy_consumed": {
+        "name": "Total Energy Consumed"
+      },
+      "total_energy_produced": {
+        "name": "Total Energy Produced"
+      },
+      "total_rated_capacity_of_all_batteries": {
+        "name": "Total Rated Capacity of All Batteries"
+      },
+      "total_solar_energy": {
+        "name": "Total Solar Energy"
+      }
+    }
+  },
+  "exceptions": {
+    "target_required": {
+      "message": "A target must be specified because more than one Ferroamp instance is configured"
+    },
+    "device_not_found": {
+      "message": "Device with ID {target} not found"
+    },
+    "prefix_not_found": {
+      "message": "No prefix found for {target}"
+    }
+  },
+  "services": {
+    "charge": {
+      "name": "Charge",
+      "description": "Makes a charge request",
+      "fields": {
+        "target": {
+          "name": "Target",
+          "description": "The EnergyHub device to control, required if more than one is configured"
+        },
+        "power": {
+          "name": "Power",
+          "description": "The power to charge with, in watts"
+        }
+      }
+    },
+    "discharge": {
+      "name": "Discharge",
+      "description": "Makes a discharge request",
+      "fields": {
+        "target": {
+          "name": "Target",
+          "description": "The EnergyHub device to control, required if more than one is configured"
+        },
+        "power": {
+          "name": "Power",
+          "description": "The power to discharge with, in watts"
+        }
+      }
+    },
+    "autocharge": {
+      "name": "Autocharge",
+      "description": "Sets the ESOs to autocharge mode",
+      "fields": {
+        "target": {
+          "name": "Target",
+          "description": "The EnergyHub device to control, required if more than one is configured"
+        }
+      }
+    }
   }
 }

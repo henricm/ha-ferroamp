@@ -2,6 +2,7 @@ from unittest.mock import call, patch
 import uuid
 
 from homeassistant.const import CONF_NAME, CONF_PREFIX
+from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import device_registry
 import pytest
 from pytest_homeassistant.common import MockConfigEntry, async_fire_mqtt_message
@@ -240,13 +241,14 @@ async def test_multiple_configs_no_target(hass, mqtt_mock):
     async_fire_mqtt_message(hass, topic, msg)
     await hass.async_block_till_done(wait_background_tasks=True)
 
-    with pytest.raises(Exception):
+    with pytest.raises(ServiceValidationError) as err:
         await hass.services.async_call(
             DOMAIN,
             "autocharge",
             {},
             blocking=True,
         )
+    assert err.value.translation_key == "target_required"
 
 
 @patch("uuid.uuid1", mock_uuid)
@@ -264,13 +266,14 @@ async def test_multiple_configs_target_not_found(hass, mqtt_mock):
     async_fire_mqtt_message(hass, topic, msg)
     await hass.async_block_till_done(wait_background_tasks=True)
 
-    with pytest.raises(Exception):
+    with pytest.raises(ServiceValidationError) as err:
         await hass.services.async_call(
             DOMAIN,
             "autocharge",
             {ATTR_TARGET: "missing"},
             blocking=True,
         )
+    assert err.value.translation_key == "device_not_found"
 
 
 @patch("uuid.uuid1", mock_uuid)
@@ -304,13 +307,14 @@ async def test_multiple_configs_target_no_prefix_found(hass, mqtt_mock):
         model="model",
     )
 
-    with pytest.raises(Exception):
+    with pytest.raises(ServiceValidationError) as err:
         await hass.services.async_call(
             DOMAIN,
             "autocharge",
             {ATTR_TARGET: dev.id},
             blocking=True,
         )
+    assert err.value.translation_key == "prefix_not_found"
 
 
 @patch("uuid.uuid1", mock_uuid)

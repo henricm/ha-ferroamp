@@ -1,17 +1,11 @@
 charge:
-  name: charge
-  description: Make a charge request
   fields:
     target:
-      name: Target
-      description: Sets the target EnergyHub device if more than one integration configured
       example: "Ferroamp EnergyHub"
       selector:
         device:
           integration: ferroamp
     power:
-      name: Power
-      description: The amount of power to charge in watts
       example: "1000"
       selector:
         number:
@@ -21,19 +15,13 @@ charge:
           unit_of_measurement: W
           mode: slider
 discharge:
-  name: discharge
-  description: Make a discharge request
   fields:
     target:
-      name: Target
-      description: Sets the target EnergyHub device if more than one integration configured
       example: "Ferroamp EnergyHub"
       selector:
         device:
           integration: ferroamp
     power:
-      name: Power
-      description: The amount of power to charge in watts
       example: "1000"
       selector:
         number:
@@ -43,12 +31,8 @@ discharge:
           unit_of_measurement: W
           mode: slider
 autocharge:
-  name: autocharge
-  description: Sets the ESOs to autocharge-mode
   fields:
     target:
-      name: Target
-      description: Sets the target EnergyHub device if more than one integration configured
       example: "Ferroamp EnergyHub"
       selector:
         device:

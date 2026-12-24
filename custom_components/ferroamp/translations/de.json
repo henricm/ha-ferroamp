@@ -13,12 +13,12 @@
         "title": "MQTT-Präfix und Name",
         "description": "Gib das Präfix für EnergyHub ExtApi und einen Namen für den EnergyHub ein"
       }
+    },
+    "abort": {
+      "already_configured": "Ein EnergyHub mit diesem Namen ist bereits konfiguriert"
     }
   },
   "options": {
-    "error": {
-      "interval": "Das Intervall muss eine positive ganze Zahl sein"
-    },
     "step": {
       "init": {
         "title": "Ferroamp-Optionen",
@@ -28,5 +28,275 @@
       }
     }
   },
-  "services": {}
+  "entity": {
+    "sensor": {
+      "adaptive_current_equalization": {
+        "name": "Adaptiver Stromausgleich (ACE)"
+      },
+      "adaptive_current_equalization_phase": {
+        "name": "Adaptiver Stromausgleich (ACE) {phase}"
+      },
+      "apparent_power": {
+        "name": "Scheinleistung"
+      },
+      "available_active_current_for_load_balancing": {
+        "name": "Verfügbarer Wirkstrom für Lastausgleich"
+      },
+      "available_rms_current_for_load_balancing": {
+        "name": "Verfügbarer Effektivstrom für Lastausgleich"
+      },
+      "available_three_phase_active_current_for_load_balancing": {
+        "name": "Verfügbarer dreiphasiger Wirkstrom für Lastausgleich"
+      },
+      "battery_current": {
+        "name": "Batteriestrom"
+      },
+      "battery_energy_consumed": {
+        "name": "Batterie verbrauchte Energie"
+      },
+      "battery_energy_produced": {
+        "name": "Batterie erzeugte Energie"
+      },
+      "battery_power": {
+        "name": "Batterieleistung"
+      },
+      "battery_voltage": {
+        "name": "Batteriespannung"
+      },
+      "consumption_power": {
+        "name": "Verbrauchsleistung"
+      },
+      "consumption_power_phase": {
+        "name": "Verbrauchsleistung {phase}"
+      },
+      "consumption_power_reactive": {
+        "name": "Verbrauchsblindleistung"
+      },
+      "consumption_power_reactive_phase": {
+        "name": "Verbrauchsblindleistung {phase}"
+      },
+      "control_status": {
+        "name": "Steuerungsstatus"
+      },
+      "dc_link_voltage": {
+        "name": "Zwischenkreisspannung"
+      },
+      "estimated_grid_frequency": {
+        "name": "Geschätzte Netzfrequenz"
+      },
+      "extapi_version": {
+        "name": "Extapi-Version"
+      },
+      "external_active_current": {
+        "name": "Externer Wirkstrom"
+      },
+      "external_active_current_phase": {
+        "name": "Externer Wirkstrom {phase}"
+      },
+      "external_energy_consumed": {
+        "name": "Extern verbrauchte Energie"
+      },
+      "external_energy_consumed_phase": {
+        "name": "Extern verbrauchte Energie {phase}"
+      },
+      "external_energy_produced": {
+        "name": "Extern erzeugte Energie"
+      },
+      "external_energy_produced_phase": {
+        "name": "Extern erzeugte Energie {phase}"
+      },
+      "external_voltage": {
+        "name": "Externe Spannung"
+      },
+      "external_voltage_phase": {
+        "name": "Externe Spannung {phase}"
+      },
+      "fault_state": {
+        "name": "Fehlerstatus"
+      },
+      "faultcode": {
+        "name": "Fehlercode"
+      },
+      "grid_current": {
+        "name": "Netzstrom"
+      },
+      "grid_current_phase": {
+        "name": "Netzstrom {phase}"
+      },
+      "grid_power": {
+        "name": "Netzleistung"
+      },
+      "grid_power_phase": {
+        "name": "Netzleistung {phase}"
+      },
+      "grid_power_reactive": {
+        "name": "Netzblindleistung"
+      },
+      "grid_power_reactive_phase": {
+        "name": "Netzblindleistung {phase}"
+      },
+      "grid_reactive_current": {
+        "name": "Netzblindstrom"
+      },
+      "grid_reactive_current_phase": {
+        "name": "Netzblindstrom {phase}"
+      },
+      "inverter_energy_consumed": {
+        "name": "Wechselrichter verbrauchte Energie"
+      },
+      "inverter_energy_consumed_phase": {
+        "name": "Wechselrichter verbrauchte Energie {phase}"
+      },
+      "inverter_energy_produced": {
+        "name": "Wechselrichter erzeugte Energie"
+      },
+      "inverter_energy_produced_phase": {
+        "name": "Wechselrichter erzeugte Energie {phase}"
+      },
+      "inverter_power_active": {
+        "name": "Wechselrichter Wirkleistung"
+      },
+      "inverter_power_active_phase": {
+        "name": "Wechselrichter Wirkleistung {phase}"
+      },
+      "inverter_power_reactive": {
+        "name": "Wechselrichter Blindleistung"
+      },
+      "inverter_power_reactive_phase": {
+        "name": "Wechselrichter Blindleistung {phase}"
+      },
+      "inverter_reactive_current": {
+        "name": "Wechselrichter Blindstrom"
+      },
+      "inverter_reactive_current_phase": {
+        "name": "Wechselrichter Blindstrom {phase}"
+      },
+      "inverter_rms_current": {
+        "name": "Wechselrichter Effektivstrom"
+      },
+      "inverter_rms_current_phase": {
+        "name": "Wechselrichter Effektivstrom {phase}"
+      },
+      "load_energy_consumed": {
+        "name": "Last verbrauchte Energie"
+      },
+      "load_energy_consumed_phase": {
+        "name": "Last verbrauchte Energie {phase}"
+      },
+      "load_energy_produced": {
+        "name": "Last erzeugte Energie"
+      },
+      "load_energy_produced_phase": {
+        "name": "Last erzeugte Energie {phase}"
+      },
+      "pcb_temperature": {
+        "name": "Platinentemperatur"
+      },
+      "pv_string_current": {
+        "name": "PV-Strangstrom"
+      },
+      "pv_string_power": {
+        "name": "PV-Strangleistung"
+      },
+      "pv_string_voltage": {
+        "name": "PV-Strangspannung"
+      },
+      "rated_capacity": {
+        "name": "Nennkapazität"
+      },
+      "rated_power": {
+        "name": "Nennleistung"
+      },
+      "relay_status": {
+        "name": "Relaisstatus"
+      },
+      "solar_power": {
+        "name": "Solarleistung"
+      },
+      "state_of_charge": {
+        "name": "Ladezustand"
+      },
+      "state_of_health": {
+        "name": "Batteriegesundheit"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "system_state": {
+        "name": "Systemstatus"
+      },
+      "system_state_of_charge": {
+        "name": "Ladezustand des Systems"
+      },
+      "system_state_of_health": {
+        "name": "Batteriegesundheit des Systems"
+      },
+      "total_energy": {
+        "name": "Gesamtenergie"
+      },
+      "total_energy_consumed": {
+        "name": "Verbrauchte Energie gesamt"
+      },
+      "total_energy_produced": {
+        "name": "Erzeugte Energie gesamt"
+      },
+      "total_rated_capacity_of_all_batteries": {
+        "name": "Gesamte Nennkapazität aller Batterien"
+      },
+      "total_solar_energy": {
+        "name": "Solarenergie gesamt"
+      }
+    }
+  },
+  "exceptions": {
+    "target_required": {
+      "message": "Es muss ein Ziel angegeben werden, da mehr als eine Ferroamp-Instanz konfiguriert ist"
+    },
+    "device_not_found": {
+      "message": "Gerät mit der ID {target} nicht gefunden"
+    },
+    "prefix_not_found": {
+      "message": "Kein Präfix für {target} gefunden"
+    }
+  },
+  "services": {
+    "charge": {
+      "name": "Laden",
+      "description": "Sendet eine Ladeanforderung",
+      "fields": {
+        "target": {
+          "name": "Ziel",
+          "description": "Das zu steuernde EnergyHub-Gerät, erforderlich, wenn mehr als eines konfiguriert ist"
+        },
+        "power": {
+          "name": "Leistung",
+          "description": "Die Ladeleistung in Watt"
+        }
+      }
+    },
+    "discharge": {
+      "name": "Entladen",
+      "description": "Sendet eine Entladeanforderung",
+      "fields": {
+        "target": {
+          "name": "Ziel",
+          "description": "Das zu steuernde EnergyHub-Gerät, erforderlich, wenn mehr als eines konfiguriert ist"
+        },
+        "power": {
+          "name": "Leistung",
+          "description": "Die Entladeleistung in Watt"
+        }
+      }
+    },
+    "autocharge": {
+      "name": "Automatisches Laden",
+      "description": "Versetzt die ESOs in den automatischen Lademodus",
+      "fields": {
+        "target": {
+          "name": "Ziel",
+          "description": "Das zu steuernde EnergyHub-Gerät, erforderlich, wenn mehr als eines konfiguriert ist"
+        }
+      }
+    }
+  }
 }
