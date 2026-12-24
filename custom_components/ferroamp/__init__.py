@@ -7,6 +7,7 @@ import uuid
 from homeassistant import config_entries, core
 from homeassistant.components import mqtt
 from homeassistant.const import CONF_NAME, CONF_PREFIX
+from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import device_registry as dr
 from homeassistant.util import slugify
 
@@ -76,20 +77,28 @@ async def async_setup(hass: core.HomeAssistant, config: dict) -> bool:
         prefix = list(hass.data[DOMAIN][DATA_PREFIXES].values())[0]
         if len(hass.data[DOMAIN][DATA_PREFIXES]) > 1:
             if len(target) == 0:
-                raise Exception(
-                    "Target needs to be specified since more than one instance of Ferroamp is available"
+                raise ServiceValidationError(
+                    translation_domain=DOMAIN, translation_key="target_required"
                 )
             _LOGGER.info(f"Looking up prefix for device with id {target}")
             device = device_registry.async_get(target)
             if device is None:
-                raise Exception(f"Device with id {target} not found")
+                raise ServiceValidationError(
+                    translation_domain=DOMAIN,
+                    translation_key="device_not_found",
+                    translation_placeholders={"target": target},
+                )
 
             prefix = None
             for c in device.config_entries:
                 prefix = hass.config_entries.async_get_entry(c).data[CONF_PREFIX]
             _LOGGER.info(f"Prefix for {target} is {prefix}")
             if prefix is None:
-                raise Exception(f"No prefix found for {target}")
+                raise ServiceValidationError(
+                    translation_domain=DOMAIN,
+                    translation_key="prefix_not_found",
+                    translation_placeholders={"target": target},
+                )
 
         cmd = {"name": cmd_name}
         if power is not None:

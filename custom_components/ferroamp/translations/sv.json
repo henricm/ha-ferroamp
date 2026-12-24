@@ -1,0 +1,302 @@
+{
+  "config": {
+    "error": {
+      "name": "Det angivna namnet är ogiltigt",
+      "prefix": "Det angivna prefixet är ogiltigt."
+    },
+    "step": {
+      "user": {
+        "data": {
+          "name": "Namn på EnergyHub",
+          "prefix": "Prefix"
+        },
+        "title": "MQTT-prefix och namn",
+        "description": "Ange prefixet för EnergyHub ExtApi och ett namn på EnergyHub"
+      }
+    },
+    "abort": {
+      "already_configured": "En EnergyHub med det här namnet är redan konfigurerad"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Ferroamp-alternativ",
+        "data": {
+          "interval": "Uppdateringsintervall i sekunder (30 om fältet lämnas tomt)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "adaptive_current_equalization": {
+        "name": "Adaptiv strömutjämning (ACE)"
+      },
+      "adaptive_current_equalization_phase": {
+        "name": "Adaptiv strömutjämning (ACE) {phase}"
+      },
+      "apparent_power": {
+        "name": "Skenbar effekt"
+      },
+      "available_active_current_for_load_balancing": {
+        "name": "Tillgänglig aktiv ström för lastbalansering"
+      },
+      "available_rms_current_for_load_balancing": {
+        "name": "Tillgänglig RMS-ström för lastbalansering"
+      },
+      "available_three_phase_active_current_for_load_balancing": {
+        "name": "Tillgänglig trefas aktiv ström för lastbalansering"
+      },
+      "battery_current": {
+        "name": "Batteriström"
+      },
+      "battery_energy_consumed": {
+        "name": "Batteri förbrukad energi"
+      },
+      "battery_energy_produced": {
+        "name": "Batteri producerad energi"
+      },
+      "battery_power": {
+        "name": "Batterieffekt"
+      },
+      "battery_voltage": {
+        "name": "Batterispänning"
+      },
+      "consumption_power": {
+        "name": "Förbrukningseffekt"
+      },
+      "consumption_power_phase": {
+        "name": "Förbrukningseffekt {phase}"
+      },
+      "consumption_power_reactive": {
+        "name": "Reaktiv förbrukningseffekt"
+      },
+      "consumption_power_reactive_phase": {
+        "name": "Reaktiv förbrukningseffekt {phase}"
+      },
+      "control_status": {
+        "name": "Styrstatus"
+      },
+      "dc_link_voltage": {
+        "name": "DC-länkspänning"
+      },
+      "estimated_grid_frequency": {
+        "name": "Uppskattad nätfrekvens"
+      },
+      "extapi_version": {
+        "name": "Extapi-version"
+      },
+      "external_active_current": {
+        "name": "Extern aktiv ström"
+      },
+      "external_active_current_phase": {
+        "name": "Extern aktiv ström {phase}"
+      },
+      "external_energy_consumed": {
+        "name": "Extern förbrukad energi"
+      },
+      "external_energy_consumed_phase": {
+        "name": "Extern förbrukad energi {phase}"
+      },
+      "external_energy_produced": {
+        "name": "Extern producerad energi"
+      },
+      "external_energy_produced_phase": {
+        "name": "Extern producerad energi {phase}"
+      },
+      "external_voltage": {
+        "name": "Extern spänning"
+      },
+      "external_voltage_phase": {
+        "name": "Extern spänning {phase}"
+      },
+      "fault_state": {
+        "name": "Felstatus"
+      },
+      "faultcode": {
+        "name": "Felkod"
+      },
+      "grid_current": {
+        "name": "Nätström"
+      },
+      "grid_current_phase": {
+        "name": "Nätström {phase}"
+      },
+      "grid_power": {
+        "name": "Näteffekt"
+      },
+      "grid_power_phase": {
+        "name": "Näteffekt {phase}"
+      },
+      "grid_power_reactive": {
+        "name": "Reaktiv näteffekt"
+      },
+      "grid_power_reactive_phase": {
+        "name": "Reaktiv näteffekt {phase}"
+      },
+      "grid_reactive_current": {
+        "name": "Reaktiv nätström"
+      },
+      "grid_reactive_current_phase": {
+        "name": "Reaktiv nätström {phase}"
+      },
+      "inverter_energy_consumed": {
+        "name": "Växelriktare förbrukad energi"
+      },
+      "inverter_energy_consumed_phase": {
+        "name": "Växelriktare förbrukad energi {phase}"
+      },
+      "inverter_energy_produced": {
+        "name": "Växelriktare producerad energi"
+      },
+      "inverter_energy_produced_phase": {
+        "name": "Växelriktare producerad energi {phase}"
+      },
+      "inverter_power_active": {
+        "name": "Växelriktare aktiv effekt"
+      },
+      "inverter_power_active_phase": {
+        "name": "Växelriktare aktiv effekt {phase}"
+      },
+      "inverter_power_reactive": {
+        "name": "Växelriktare reaktiv effekt"
+      },
+      "inverter_power_reactive_phase": {
+        "name": "Växelriktare reaktiv effekt {phase}"
+      },
+      "inverter_reactive_current": {
+        "name": "Växelriktare reaktiv ström"
+      },
+      "inverter_reactive_current_phase": {
+        "name": "Växelriktare reaktiv ström {phase}"
+      },
+      "inverter_rms_current": {
+        "name": "Växelriktare RMS-ström"
+      },
+      "inverter_rms_current_phase": {
+        "name": "Växelriktare RMS-ström {phase}"
+      },
+      "load_energy_consumed": {
+        "name": "Last förbrukad energi"
+      },
+      "load_energy_consumed_phase": {
+        "name": "Last förbrukad energi {phase}"
+      },
+      "load_energy_produced": {
+        "name": "Last producerad energi"
+      },
+      "load_energy_produced_phase": {
+        "name": "Last producerad energi {phase}"
+      },
+      "pcb_temperature": {
+        "name": "Kretskortstemperatur"
+      },
+      "pv_string_current": {
+        "name": "PV-strängström"
+      },
+      "pv_string_power": {
+        "name": "PV-strängeffekt"
+      },
+      "pv_string_voltage": {
+        "name": "PV-strängspänning"
+      },
+      "rated_capacity": {
+        "name": "Märkkapacitet"
+      },
+      "rated_power": {
+        "name": "Märkeffekt"
+      },
+      "relay_status": {
+        "name": "Relästatus"
+      },
+      "solar_power": {
+        "name": "Soleffekt"
+      },
+      "state_of_charge": {
+        "name": "Laddningsnivå"
+      },
+      "state_of_health": {
+        "name": "Batterihälsa"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "system_state": {
+        "name": "Systemstatus"
+      },
+      "system_state_of_charge": {
+        "name": "Systemets laddningsnivå"
+      },
+      "system_state_of_health": {
+        "name": "Systemets batterihälsa"
+      },
+      "total_energy": {
+        "name": "Total energi"
+      },
+      "total_energy_consumed": {
+        "name": "Total förbrukad energi"
+      },
+      "total_energy_produced": {
+        "name": "Total producerad energi"
+      },
+      "total_rated_capacity_of_all_batteries": {
+        "name": "Total märkkapacitet för alla batterier"
+      },
+      "total_solar_energy": {
+        "name": "Total solenergi"
+      }
+    }
+  },
+  "exceptions": {
+    "target_required": {
+      "message": "Ett mål måste anges eftersom fler än en Ferroamp-instans är konfigurerad"
+    },
+    "device_not_found": {
+      "message": "Enheten med ID {target} hittades inte"
+    },
+    "prefix_not_found": {
+      "message": "Inget prefix hittades för {target}"
+    }
+  },
+  "services": {
+    "charge": {
+      "name": "Ladda",
+      "description": "Skickar en begäran om laddning",
+      "fields": {
+        "target": {
+          "name": "Mål",
+          "description": "EnergyHub-enheten som ska styras, krävs om fler än en är konfigurerad"
+        },
+        "power": {
+          "name": "Effekt",
+          "description": "Effekten att ladda med, i watt"
+        }
+      }
+    },
+    "discharge": {
+      "name": "Ladda ur",
+      "description": "Skickar en begäran om urladdning",
+      "fields": {
+        "target": {
+          "name": "Mål",
+          "description": "EnergyHub-enheten som ska styras, krävs om fler än en är konfigurerad"
+        },
+        "power": {
+          "name": "Effekt",
+          "description": "Effekten att ladda ur med, i watt"
+        }
+      }
+    },
+    "autocharge": {
+      "name": "Automatisk laddning",
+      "description": "Sätter ESO-enheterna i läget för automatisk laddning",
+      "fields": {
+        "target": {
+          "name": "Mål",
+          "description": "EnergyHub-enheten som ska styras, krävs om fler än en är konfigurerad"
+        }
+      }
+    }
+  }
+}
