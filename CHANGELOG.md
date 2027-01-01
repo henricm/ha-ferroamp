@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.20.0](https://github.com/henricm/ha-ferroamp/compare/v1.19.0...v1.20.0) (2027-01-01)
+
+
+### Features
+
+* **i18n:** translate sensors and services and add Swedish ([44fd511](https://github.com/henricm/ha-ferroamp/commit/44fd51141fe58abbe48108b5ca08e7c32d0cf940))
+
+
+### Build System
+
+* **deps:** bump pytest-homeassistant from 2026.12.3 to 2026.12.4 ([03eacf4](https://github.com/henricm/ha-ferroamp/commit/03eacf446e909fcc7bb0d15d809c4ad70cafbd31))
+
 ## [1.19.0](https://github.com/henricm/ha-ferroamp/compare/v1.18.0...v1.19.0) (2026-12-23)
 
 
